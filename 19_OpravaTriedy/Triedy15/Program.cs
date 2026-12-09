@@ -5,6 +5,9 @@
 //   Bela
 
 Dog[] dogs = new Dog[3];
+dogs[0] = new Dog();
+dogs[1] = new Dog();
+dogs[2] = new Dog();
 dogs[0].Name = "Rex";
 dogs[1].Name = "Max";
 dogs[2].Name = "Bela";

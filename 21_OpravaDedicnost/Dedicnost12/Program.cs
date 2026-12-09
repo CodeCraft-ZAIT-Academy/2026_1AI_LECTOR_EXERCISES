@@ -6,7 +6,7 @@ Dog rex = new Dog();
 rex.Name = "Rex";
 Console.WriteLine(rex.Name);
 
-class Animal
+public class Animal
 {
     public string Name { get; set; }
 }

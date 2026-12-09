@@ -4,8 +4,8 @@
 
 Motorcycle moto = new Motorcycle();
 moto.Color = "cierne";
-moto.NumberOfDoors = 2;
-Console.WriteLine(moto.Color + ", dveri: " + moto.NumberOfDoors);
+moto.HasSidecar = true;
+Console.WriteLine(moto.Color + ", sidecar: " + moto.HasSidecar);
 
 public class Vehicle
 {

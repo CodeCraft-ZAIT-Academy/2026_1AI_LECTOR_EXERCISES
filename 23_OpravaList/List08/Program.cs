@@ -5,7 +5,7 @@
 //   Cyril
 
 List<string> names = new List<string> { "Anna", "Boris", "Cyril" };
-foreach (string name in names.Count)
+foreach (string name in names)
 {
     Console.WriteLine(name);
 }

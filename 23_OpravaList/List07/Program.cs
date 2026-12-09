@@ -3,5 +3,5 @@
 //   5, 10
 
 List<int> numbers = new List<int> { 5, 10, 15 };
-numbers.Count = 2;
+//numbers.Count = 2;
 Console.WriteLine(string.Join(", ", numbers));

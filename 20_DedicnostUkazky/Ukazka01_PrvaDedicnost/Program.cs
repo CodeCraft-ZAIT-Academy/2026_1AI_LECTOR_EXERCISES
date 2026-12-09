@@ -12,6 +12,13 @@ rex.Age = 3;            // vlastnosť zdedená z Animal
 rex.Eat();              // metóda zdedená z Animal
 rex.Bark();             // vlastná metóda triedy Dog
 
+Cat skorica = new Cat();
+skorica.Name = "Skorica";
+skorica.Age = 48;
+
+skorica.Eat();
+skorica.Mau();
+
 public class Animal
 {
     public string Name { get; set; }
@@ -29,5 +36,21 @@ public class Dog : Animal
     public void Bark()
     {
         Console.WriteLine(Name + ": Haf haf!");
+    }
+}
+
+public class Cat : Animal
+{
+    public void Mau()
+    {
+        Console.WriteLine(Name + ": mauuuuu!");
+    }
+}
+
+public class BritishCat : Cat
+{
+    public new void Mau()
+    {
+        Console.WriteLine(Name + ": maaaaaaaaaaaaaauuuuu!");
     }
 }

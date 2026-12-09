@@ -3,7 +3,7 @@
 //   Rex
 
 Dog myDog = new Dog();
-myDog.name = "Rex";
+myDog.Name = "Rex";
 Console.WriteLine(myDog.Name);
 
 public class Dog

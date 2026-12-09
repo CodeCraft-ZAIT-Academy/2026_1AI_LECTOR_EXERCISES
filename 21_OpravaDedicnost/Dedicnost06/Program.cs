@@ -19,7 +19,7 @@ public class Animal
 
 public class Dog : Animal
 {
-    public Dog(string name, int age) : base(age, name)
+    public Dog(string name, int age) : base(name, age)
     {
     }
 }

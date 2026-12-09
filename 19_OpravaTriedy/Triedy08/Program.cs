@@ -2,11 +2,13 @@
 // Očakávaný výstup:
 //   Rex
 
-public class Dog
-{
-    public string Name { get; set; }
-}
+
 
 Dog myDog = new Dog();
 myDog.Name = "Rex";
 Console.WriteLine(myDog.Name);
+
+public class Dog
+{
+    public string Name { get; set; }
+}

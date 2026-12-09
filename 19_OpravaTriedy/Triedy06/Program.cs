@@ -10,7 +10,7 @@ public class Dog
 {
     public string Name { get; set; }
 
-    void Speak()
+    public void Speak()
     {
         Console.WriteLine(Name + ": Haf haf!");
     }

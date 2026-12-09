@@ -4,7 +4,7 @@
 
 Dog myDog = new Dog();
 myDog.Name = "Rex";
-Dog.Speak();
+myDog.Speak();
 
 public class Dog
 {

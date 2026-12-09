@@ -18,7 +18,7 @@ public class Animal
     }
 }
 
-public class Mammal
+public class Mammal :Animal
 {
     public void Breathe()
     {
@@ -26,6 +26,6 @@ public class Mammal
     }
 }
 
-public class Dog : Animal, Mammal
+public class Dog : Mammal
 {
 }

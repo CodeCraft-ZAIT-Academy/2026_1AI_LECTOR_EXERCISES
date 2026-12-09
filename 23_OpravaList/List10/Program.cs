@@ -3,5 +3,5 @@
 //   5, 20, 10
 
 List<int> numbers = new List<int> { 5, 10 };
-numbers.Insert(20);
+numbers.Insert(1, 20);
 Console.WriteLine(string.Join(", ", numbers));

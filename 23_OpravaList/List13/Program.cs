@@ -3,5 +3,5 @@
 //   2, 4, 6, 9
 
 List<int> numbers = new List<int> { 4, 2, 9, 6 };
-List<int> sorted = numbers.Sort();
-Console.WriteLine(string.Join(", ", sorted));
+numbers.Sort();
+Console.WriteLine(string.Join(", ", numbers));

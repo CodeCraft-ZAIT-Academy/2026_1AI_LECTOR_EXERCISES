@@ -5,4 +5,4 @@
 List<string> names = new List<string>();
 names.Add("Anna");
 names.Add("Boris");
-Console.WriteLine("Pocet mien: " + names.Length);
+Console.WriteLine("Pocet mien: " + names.Count);

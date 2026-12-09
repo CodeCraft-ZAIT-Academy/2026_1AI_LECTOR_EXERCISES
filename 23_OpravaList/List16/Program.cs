@@ -5,7 +5,7 @@
 //   Cyril
 
 List<string> names = new List<string> { "Anna", "Boris", "Cyril" };
-for (int i = 0; i <= names.Count; i++)
+for (int i = 0; i < names.Count; i++)
 {
     Console.WriteLine(names[i]);
 }

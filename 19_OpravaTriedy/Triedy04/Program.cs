@@ -4,7 +4,7 @@
 
 Dog myDog = new Dog();
 myDog.Name = "Rex";
-myDog.Age = "3";
+myDog.Age = 3;
 Console.WriteLine(myDog.Name + " ma " + myDog.Age + " roky");
 
 public class Dog

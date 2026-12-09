@@ -15,5 +15,6 @@ public class Rectangle
     public int Area()
     {
         int result = Width * Height;
+        return result;
     }
 }

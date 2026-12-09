@@ -4,6 +4,9 @@
 //   cierne
 
 Vehicle[] garage = new Vehicle[2];
+garage[0] = new Vehicle();
+garage[1] = new Vehicle();
+
 garage[0].Color = "cervene";
 garage[1].Color = "cierne";
 

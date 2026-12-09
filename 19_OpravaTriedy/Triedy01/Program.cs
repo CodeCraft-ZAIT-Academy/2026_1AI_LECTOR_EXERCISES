@@ -2,7 +2,7 @@
 // Očakávaný výstup:
 //   Rex
 
-Dog myDog;
+Dog myDog = new Dog();
 myDog.Name = "Rex";
 Console.WriteLine(myDog.Name);
 

@@ -8,5 +8,5 @@ Console.WriteLine(myDog.Name);
 
 public class Dog
 {
-    public string Name { get; set }
+    public string Name { get; set; }
 }

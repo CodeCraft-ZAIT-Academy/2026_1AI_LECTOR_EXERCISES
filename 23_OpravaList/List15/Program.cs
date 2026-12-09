@@ -3,4 +3,4 @@
 //   Posledny: 15
 
 List<int> numbers = new List<int> { 5, 10, 15 };
-Console.WriteLine("Posledny: " + numbers[numbers.Count]);
+Console.WriteLine("Posledny: " + numbers[numbers.Count - 1]);

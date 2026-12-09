@@ -2,7 +2,7 @@
 // Očakávaný výstup:
 //   Rex (Labrador)
 
-Dog rex = new Dog("Rex");
+Dog rex = new Dog("Rex", "Labrador");
 Console.WriteLine(rex.Name + " (" + rex.Breed + ")");
 
 public class Animal

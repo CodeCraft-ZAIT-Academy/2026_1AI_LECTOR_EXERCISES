@@ -2,7 +2,7 @@
 // Očakávaný výstup:
 //   Rex 3
 
-Dog myDog = new Dog("Rex");
+Dog myDog = new Dog("Rex", 3);
 Console.WriteLine(myDog.Name + " " + myDog.Age);
 
 public class Dog

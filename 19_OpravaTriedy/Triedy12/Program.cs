@@ -2,7 +2,7 @@
 // Očakávaný výstup:
 //   Anna ma 30 rokov
 
-Person anna = new Person(30, "Anna");
+Person anna = new Person("Anna", 30);
 Console.WriteLine(anna.Name + " ma " + anna.Age + " rokov");
 
 public class Person

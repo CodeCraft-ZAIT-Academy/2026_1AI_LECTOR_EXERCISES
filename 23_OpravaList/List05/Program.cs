@@ -3,6 +3,6 @@
 //   2
 
 List<int> numbers = new List<int>();
-numbers.add(5);
-numbers.add(10);
+numbers.Add(5);
+numbers.Add(10);
 Console.WriteLine(numbers.Count);

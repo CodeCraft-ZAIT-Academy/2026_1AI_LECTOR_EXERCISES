@@ -6,7 +6,7 @@
 //   3. Spusti s F11 (Step Into) a sleduj, kam skáče debugger.
 
 Console.WriteLine("Vytvaram psa...");
-Dog rex = new Dog();
+Animal rex = new Dog();
 Console.WriteLine("Pes je hotovy");
 
 public class Animal

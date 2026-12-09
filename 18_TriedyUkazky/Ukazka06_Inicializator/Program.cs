@@ -5,6 +5,10 @@
 //   2. Vytvor hrdinu s inou silou útoku v inicializátore.
 //   3. Pridaj vlastnosť Mana s predvolenou hodnotou 50.
 
+Dog aa = new Dog();
+aa.Name = "Rex";
+aa.Age = 3;
+
 Dog a = new Dog { Name = "Rex", Age = 3 };
 Console.WriteLine(a.Name + " " + a.Age);
 

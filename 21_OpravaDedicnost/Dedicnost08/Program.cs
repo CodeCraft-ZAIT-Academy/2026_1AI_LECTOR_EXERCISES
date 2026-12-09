@@ -3,7 +3,7 @@
 //   Rex papa
 //   Rex: Haf haf!
 
-Animal pet = new Dog { Name = "Rex" };
+Dog pet = new Dog { Name = "Rex" };
 pet.Eat();
 pet.Bark();
 

@@ -5,6 +5,8 @@
 //   2. Pridaj štvrtého študenta (zväčši pole).
 //   3. Vypíš len študentov so známkou 1 alebo 2.
 
+int[] cisla = new int[2];
+
 Student[] students = new Student[3];
 
 students[0] = new Student { Name = "Anna", Grade = 1 };

@@ -2,7 +2,7 @@
 // Očakávaný výstup:
 //   Micka
 
-Cat micka = new Dog();
+Cat micka = new Cat();
 micka.Name = "Micka";
 Console.WriteLine(micka.Name);
 

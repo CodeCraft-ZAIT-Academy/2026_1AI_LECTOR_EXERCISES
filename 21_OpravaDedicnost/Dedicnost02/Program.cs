@@ -13,7 +13,7 @@ public class Character
     public int Health { get; set; } = 100;
 }
 
-public class Wizard
+public class Wizard : Character
 {
     public int Mana { get; set; }
 }

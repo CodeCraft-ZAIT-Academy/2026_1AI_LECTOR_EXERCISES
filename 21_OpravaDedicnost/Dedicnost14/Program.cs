@@ -2,7 +2,7 @@
 // Očakávaný výstup:
 //   Vozidiel: 2
 
-List<Car> garage = new List<Car>();
+List<Vehicle> garage = new List<Vehicle>();
 garage.Add(new Car { Color = "cervene" });
 garage.Add(new Motorcycle { Color = "cierne" });
 Console.WriteLine("Vozidiel: " + garage.Count);
